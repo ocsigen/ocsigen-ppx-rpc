@@ -96,5 +96,5 @@ in the default mode. Use ocsigen-ppx-rpc 1.x with older versions.
 
 {1 API}
 
-The library has no public API: {!module-Ppx_rpc} only registers the
-PPX.
+Linking the library registers the PPX. {!module-Ppx_rpc} only exposes
+the configuration set by the options, for custom PPX drivers.
