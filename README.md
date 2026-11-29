@@ -9,17 +9,21 @@ Installation
 
 _ocsigen-ppx-rpc_ can be installed via [OPAM](https://opam.ocaml.org):
 
-    opam install ocsigen-ppx-rpc
+```sh
+opam install ocsigen-ppx-rpc
+```
 
 Buildsystem integration
 -----------------------
 
 With Dune, you should add a `preprocess` directive to your target:
 
-    (executable
-      (libraries whatever)
-      (preprocess (pps ocsigen-ppx-rpc))
-      (name blah))
+```dune
+(executable
+  (libraries whatever)
+  (preprocess (pps ocsigen-ppx-rpc))
+  (name blah))
+```
 
 Usage
 -----
@@ -52,10 +56,12 @@ Start. So, it automatically inserts `Os.Session` wrappers. If you want
 to use it with Eliom but without Ocsigen Start, you can use the option
 `--rpc-raw`
 
-    (executable
-      (libraries whatever)
-      (preprocess (pps ocsigen-ppx-rpc --rpc-raw))
-      (name blah))
+```dune
+(executable
+  (libraries whatever)
+  (preprocess (pps ocsigen-ppx-rpc --rpc-raw))
+  (name blah))
+```
 
 The option `--rpc-internal` is used when compiling Ocsigen Start
 itself: the wrappers are emitted with the short module names its
