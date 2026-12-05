@@ -2,7 +2,7 @@
   File "missing_annot.ml", line 1, characters 20-21:
   1 | let%rpc f (x : int) y = ()
                           ^
-  Error: Missing parameter type anotation
+  Error: Missing parameter type annotation
   [1]
   $ run_ppx no_param.ml
   File "no_param.ml", line 1, characters 0-14:

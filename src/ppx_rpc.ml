@@ -46,7 +46,7 @@ let print_error ~loc (e : error) =
   let error_str =
     match e with
     | No_parameter -> "The function must have at least one parameter"
-    | Missing_parameter_type -> "Missing parameter type anotation"
+    | Missing_parameter_type -> "Missing parameter type annotation"
     | Missing_parameter_name -> "The parameter should be a variable"
     | Reserved_parameter nm ->
         Printf.sprintf "Parameter '%s' has a reserved name" nm

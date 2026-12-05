@@ -1,3 +1,9 @@
+## Unreleased
+
+* `Ppx_rpc` has an interface. It hides the rewriter internals and only
+  exposes the references set by the options (`raw`, `cache`,
+  `internal`), which a custom PPX driver can set.
+
 ## 2.0 (2026-10-30)
 
 Breaking changes:
